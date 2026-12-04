@@ -14,7 +14,7 @@ export const wedding = {
   closing: 'Your presence will make our joy more complete.',
   signoff: 'With Love, Both Families',
   // Change this URL to use another local audio file placed in public/audio.
-  musicSrc: '/audio/wedding-melody.wav',
+  musicSrc: '/audio/Meherezylaa-MassTamilan.mp3',
   mapsUrl:
     'https://www.google.com/maps/search/?api=1&query=Thiruvalluvar+Marriage+Hall%2C+Manali%2C+Chennai-68',
   mapEmbedUrl:
