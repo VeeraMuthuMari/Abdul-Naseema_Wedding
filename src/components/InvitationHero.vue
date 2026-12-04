@@ -1,7 +1,9 @@
 <script setup>
+import { ref } from 'vue'
 import { wedding } from '../data/wedding'
 
 const emit = defineEmits(['open'])
+const opening = ref(false)
 
 const petals = Array.from({ length: 14 }, (_, index) => ({
   left: `${(index * 37 + 8) % 100}%`,
@@ -14,11 +16,24 @@ const particles = Array.from({ length: 24 }, (_, index) => ({
   top: `${(index * 17 + 8) % 92}%`,
   delay: `${index * -170}ms`,
 }))
+
+function open() {
+  if (opening.value) return
+  opening.value = true
+  window.setTimeout(() => emit('open'), 420)
+}
 </script>
 
 <template>
-  <section class="hero" aria-labelledby="hero-title">
+  <section class="hero" :class="{ 'hero--opening': opening }" aria-labelledby="hero-title">
     <div class="hero-pattern" aria-hidden="true"></div>
+    <div class="hero-crescent" aria-hidden="true"></div>
+    <div class="hero-lantern hero-lantern--left" aria-hidden="true">
+      <span></span><i>۞</i>
+    </div>
+    <div class="hero-lantern hero-lantern--right" aria-hidden="true">
+      <span></span><i>۞</i>
+    </div>
     <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
     <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
     <div class="particle-field" aria-hidden="true">
@@ -51,9 +66,9 @@ const particles = Array.from({ length: 24 }, (_, index) => ({
       <div class="hero-frame__corner hero-frame__corner--br"></div>
 
       <div class="hero-content">
-        <div class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+        <div class="bismillah" lang="ar" dir="rtl">{{ wedding.arabicBlessing }}</div>
         <div class="mini-ornament" aria-hidden="true"><span></span><i>✦</i><span></span></div>
-        <p class="hero-eyebrow">A celebration of love &amp; faith</p>
+        <p class="hero-eyebrow">{{ wedding.transliteration }}</p>
         <h1 id="hero-title" class="hero-title">A Wedding<br /><em>Invitation</em></h1>
         <p class="hero-intro">In the name of Allah, the Most Merciful</p>
         <div class="hero-names">
@@ -62,8 +77,8 @@ const particles = Array.from({ length: 24 }, (_, index) => ({
           <span>{{ wedding.bride }}</span>
         </div>
         <p class="hero-date">{{ wedding.date }} <span>·</span> {{ wedding.day }}</p>
-        <button class="button button--gold hero-button" type="button" @click="emit('open')">
-          <span>Open Invitation</span><span class="button-arrow" aria-hidden="true">↓</span>
+        <button class="button button--gold hero-button" type="button" :disabled="opening" @click="open">
+          <span>{{ opening ? 'Opening...' : 'Open Your Invitation' }}</span><span class="button-arrow" aria-hidden="true">↓</span>
         </button>
       </div>
       <div class="hero-stamp" aria-hidden="true"><span>With<br />love</span><i>✦</i></div>

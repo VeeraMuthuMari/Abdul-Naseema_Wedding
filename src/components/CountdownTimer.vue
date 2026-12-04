@@ -6,6 +6,7 @@ const props = defineProps({
 })
 
 const now = ref(Date.now())
+const finished = computed(() => new Date(props.target).getTime() <= now.value)
 let timer
 
 const remaining = computed(() => {
@@ -23,8 +24,10 @@ const remaining = computed(() => {
 })
 
 onMounted(() => {
+  if (finished.value) return
   timer = window.setInterval(() => {
     now.value = Date.now()
+    if (finished.value) window.clearInterval(timer)
   }, 1000)
 })
 
@@ -32,10 +35,15 @@ onUnmounted(() => window.clearInterval(timer))
 </script>
 
 <template>
-  <div class="countdown" role="timer" aria-label="Time remaining until the wedding">
-    <div v-for="unit in remaining" :key="unit.label" class="countdown-unit">
-      <span class="countdown-number">{{ String(unit.value).padStart(2, '0') }}</span>
-      <span class="countdown-label">{{ unit.label }}</span>
+  <div class="countdown-wrap">
+    <div v-if="finished" class="countdown-finished" role="status">The celebration is underway</div>
+    <div v-else class="countdown" role="timer" aria-label="Time remaining until the wedding">
+      <div v-for="unit in remaining" :key="unit.label" class="countdown-unit">
+        <Transition name="countdown-tick" mode="out-in">
+          <span :key="unit.value" class="countdown-number">{{ String(unit.value).padStart(2, '0') }}</span>
+        </Transition>
+        <span class="countdown-label">{{ unit.label }}</span>
+      </div>
     </div>
   </div>
 </template>

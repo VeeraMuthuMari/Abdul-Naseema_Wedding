@@ -18,6 +18,14 @@ import { wedding } from '../data/wedding'
       <h3>{{ wedding.venue }}</h3>
       <p class="venue-address">{{ wedding.address }}</p>
       <p class="venue-time">{{ wedding.day }}, {{ wedding.date }} <span>·</span> {{ wedding.time }}</p>
+      <div class="venue-map">
+        <iframe
+          :src="wedding.mapEmbedUrl"
+          title="Google Maps location for Thiruvalluvar Marriage Hall"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
       <a class="button button--outline" :href="wedding.mapsUrl" target="_blank" rel="noopener noreferrer">
         <span>Get Directions</span>
         <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
