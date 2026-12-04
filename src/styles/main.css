@@ -300,7 +300,11 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold-light); ou
 }
 .hero-frame::before { inset: 12px; border-color: rgba(214, 179, 106, .3); }
 .hero-frame::after { inset-inline: 12%; border-color: rgba(214, 179, 106, .6); }
-.hero--opening .hero-frame { opacity: .38; transform: scale(1.035); filter: blur(2px); }
+.hero--opening .hero-frame {
+  border-color: rgba(240, 221, 168, .95);
+  box-shadow: inset 0 0 0 9px rgba(214, 179, 106, .08), 0 0 110px rgba(214, 179, 106, .22);
+  transform: scale(1.012);
+}
 .hero-crescent {
   position: absolute;
   top: 13%;

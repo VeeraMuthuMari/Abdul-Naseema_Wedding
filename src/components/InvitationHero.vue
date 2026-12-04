@@ -20,7 +20,10 @@ const particles = Array.from({ length: 24 }, (_, index) => ({
 function open() {
   if (opening.value) return
   opening.value = true
-  window.setTimeout(() => emit('open'), 420)
+  emit('open')
+  window.setTimeout(() => {
+    opening.value = false
+  }, 520)
 }
 </script>
 
