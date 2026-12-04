@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" fill="none">
+  <defs>
+    <linearGradient id="frame" x1="62" y1="50" x2="455" y2="466" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9D49A"/>
+      <stop offset=".48" stop-color="#B98645"/>
+      <stop offset="1" stop-color="#F2DFAE"/>
+    </linearGradient>
+    <linearGradient id="veil" x1="136" y1="86" x2="377" y2="377" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1E5CC"/>
+      <stop offset=".55" stop-color="#D8C6A7"/>
+      <stop offset="1" stop-color="#B98D72"/>
+    </linearGradient>
+    <linearGradient id="suit" x1="288" y1="177" x2="403" y2="421" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6A2330"/>
+      <stop offset="1" stop-color="#35131D"/>
+    </linearGradient>
+    <linearGradient id="dress" x1="112" y1="208" x2="290" y2="453" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B3340"/>
+      <stop offset="1" stop-color="#4B1723"/>
+    </linearGradient>
+    <filter id="shadow" x="79" y="58" width="365" height="408" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+  <circle cx="260" cy="258" r="221" fill="#E8D6B2" fill-opacity=".12"/>
+  <circle cx="260" cy="258" r="211" stroke="url(#frame)" stroke-opacity=".63"/>
+  <circle cx="260" cy="258" r="199" stroke="url(#frame)" stroke-opacity=".28" stroke-dasharray="2 7"/>
+  <path d="M130 155c31-71 88-111 130-111s99 40 130 111" stroke="url(#frame)" stroke-width="2"/>
+  <path d="M143 142c30-58 76-88 117-88s87 30 117 88" stroke="url(#frame)" stroke-opacity=".55"/>
+  <path d="M125 415c31 34 79 56 135 56s104-22 135-56" stroke="url(#frame)" stroke-width="2"/>
+  <path d="M113 400c35 44 87 69 147 69s112-25 147-69" stroke="url(#frame)" stroke-opacity=".45"/>
+  <path d="M160 112c-17 42-35 104-31 165 4 66 44 113 99 138l42-4V94l-110 18Z" fill="url(#veil)" fill-opacity=".88" stroke="#E5D2A9" stroke-width="2"/>
+  <path d="M359 112c17 42 35 104 31 165-4 66-44 113-99 138l-42-4V94l110 18Z" fill="url(#veil)" fill-opacity=".88" stroke="#E5D2A9" stroke-width="2"/>
+  <path d="M161 128c23-50 60-77 99-77s76 27 99 77" stroke="#E9D9B6" stroke-width="2"/>
+  <path d="M179 106c19-32 48-49 81-49s62 17 81 49" stroke="#B7945B" stroke-opacity=".65"/>
+  <path d="M190 219c7-46 34-75 70-75s63 29 70 75l-17 76H207l-17-76Z" fill="#D6BCA0"/>
+  <path d="M213 212c5-35 21-55 47-55s42 20 47 55l-7 58h-80l-7-58Z" fill="#6F493C"/>
+  <path d="M215 227c5-19 18-31 45-31s40 12 45 31v18c-6 28-23 45-45 45s-39-17-45-45v-18Z" fill="#C98F72"/>
+  <path d="M213 225c1-26 14-50 47-50 31 0 45 21 47 49-9-9-15-20-18-32-14 14-37 23-76 25Z" fill="#51362F"/>
+  <path d="M206 211c7-43 26-69 56-69s49 26 56 69c-13-14-23-32-27-50-14 21-42 36-85 39Z" fill="#B99554" stroke="#F0D98F" stroke-width="2"/>
+  <path d="M210 206c7-35 23-53 52-53s45 18 52 53" stroke="#F0D98F" stroke-width="2"/>
+  <path d="M224 227h.5m69-.5h.5" stroke="#5C3730" stroke-width="3" stroke-linecap="round"/>
+  <path d="M251 260c6 4 12 4 18 0" stroke="#884D43" stroke-width="2" stroke-linecap="round"/>
+  <path d="M207 293c14 21 33 32 53 32s39-11 53-32l46 32 27 100H134l27-100 46-32Z" fill="url(#dress)" stroke="#D3AE65" stroke-width="2"/>
+  <path d="M207 296c14 19 34 29 53 29s39-10 53-29l-13 104h-80l-13-104Z" fill="#E4D4B5"/>
+  <path d="M218 298c12 16 26 24 42 24s30-8 42-24" stroke="#BD9C5C" stroke-width="2"/>
+  <path d="M142 377h236m-225 16h215" stroke="#D3AE65" stroke-opacity=".5"/>
+  <path d="M153 352c12 4 18 11 19 22m195-22c-12 4-18 11-19 22" stroke="#E8D39B" stroke-width="2"/>
+  <path d="M180 321c-4 15-3 31 4 47m156-47c4 15 3 31-4 47" stroke="#D3AE65" stroke-width="2"/>
+  <path d="M237 310c-4 10-6 20-6 29m58-29c4 10 6 20 6 29" stroke="#C9A768" stroke-width="2"/>
+  <circle cx="260" cy="344" r="7" fill="#C9A45A"/>
+  <circle cx="260" cy="344" r="3" fill="#F2DFAE"/>
+  <path d="M142 108c5 7 11 11 19 12m217-12c-5 7-11 11-19 12" stroke="#D2AC67" stroke-width="2"/>
+  <path d="m148 88 4 9 9 4-9 4-4 9-4-9-9-4 9-4 4-9Zm224 0 4 9 9 4-9 4-4 9-4-9-9-4 9-4 4-9Z" fill="#D3AE65"/>
+  <circle cx="126" cy="220" r="4" fill="#D3AE65"/>
+  <circle cx="394" cy="220" r="4" fill="#D3AE65"/>
+</svg>
